@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شبكة مكة الذكية - المتكاملة لعام 2025</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-mosque"></i>
+                <span>شبكة مكة الذكية</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#services">الخدمات</a></li>
+                <li><a href="#dashboard">لوحة التحكم</a></li>
+                <li><a href="#about">عن المشروع</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>نحو مكة أذكى وأكثر استدامة</h1>
+            <p>مشروع شبكة مكة الذكية المتكاملة لعام 2025</p>
+            <p class="hero-subtitle">ربط الخدمات الأساسية باستخدام تقنيات AI و IoT لتحقيق جودة حياة أعلى</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="scrollToSection('dashboard')">لوحة التحكم المباشرة</button>
+                <button class="btn-secondary" onclick="scrollToSection('services')">اكتشف الخدمات</button>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="smart-city-animation">
+                <div class="building building-1"></div>
+                <div class="building building-2"></div>
+                <div class="building building-3"></div>
+                <div class="sensor sensor-1"></div>
+                <div class="sensor sensor-2"></div>
+                <div class="sensor sensor-3"></div>
+                <div class="data-flow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>الخدمات الذكية</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-trash-alt"></i>
+                    </div>
+                    <h3>إدارة النفايات الذكية</h3>
+                    <p>مستشعرات ذكية لقياس مستوى الامتلاء وتوجيه شاحنات النفايات بشكل ديناميكي</p>
+                    <div class="service-features">
+                        <span>مستشعرات في الوقت الفعلي</span>
+                        <span>توجيه ذكي للشاحنات</span>
+                        <span>تقليل التكاليف</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>النقل الذكي</h3>
+                    <p>تحليل الحركة المرورية وتوفير حلول تنقل مرنة مع خرائط حرارية</p>
+                    <div class="service-features">
+                        <span>تحليل تدفق المركبات</span>
+                        <span>خرائط حرارية</span>
+                        <span>اقتراحات ذكية</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>البيئة الذكية</h3>
+                    <p>مراقبة جودة الهواء والضوضاء والرطوبة مع اكتشاف التغيرات البيئية</p>
+                    <div class="service-features">
+                        <span>مراقبة جودة الهواء</span>
+                        <span>اكتشاف الحرائق</span>
+                        <span>تنبيهات مبكرة</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3>الطوارئ الذكية</h3>
+                    <p>نظام ذكاء اصطناعي للكشف التلقائي عن الحوادث والطوارئ</p>
+                    <div class="service-features">
+                        <span>كشف تلقائي للحوادث</span>
+                        <span>توجيه المواطنين</span>
+                        <span>استجابة سريعة</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="dashboard">
+        <div class="container">
+            <h2>لوحة التحكم المباشرة</h2>
+            <div class="dashboard-grid">
+                <div class="dashboard-card">
+                    <h3>النفايات</h3>
+                    <div class="metric">
+                        <div class="metric-value" id="waste-level">78%</div>
+                        <div class="metric-label">مستوى الامتلاء</div>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 78%"></div>
+                    </div>
+                    <div class="status">حاويات تحتاج جمع</div>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>النقل</h3>
+                    <div class="metric">
+                        <div class="metric-value" id="traffic-level">65%</div>
+                        <div class="metric-label">كثافة مرورية</div>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 65%"></div>
+                    </div>
+                    <div class="status">تدفق طبيعي</div>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>البيئة</h3>
+                    <div class="metric">
+                        <div class="metric-value" id="air-quality">92%</div>
+                        <div class="metric-label">جودة الهواء</div>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 92%"></div>
+                    </div>
+                    <div class="status">ممتازة</div>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>الطوارئ</h3>
+                    <div class="metric">
+                        <div class="metric-value" id="emergency-status">0</div>
+                        <div class="metric-label">حالات طارئة</div>
+                    </div>
+                    <div class="emergency-indicator">
+                        <div class="indicator-dot safe"></div>
+                    </div>
+                    <div class="status">جميع الأنظمة آمنة</div>
+                </div>
+            </div>
+
+            <div class="real-time-map">
+                <h3>خريطة المدينة المباشرة</h3>
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <p>خريطة تفاعلية للمدينة مع مواقع المستشعرات</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>عن المشروع</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>أهداف المشروع</h3>
+                    <ul>
+                        <li>ربط الخدمات في نظام موحد</li>
+                        <li>التنبؤ بالكوارث</li>
+                        <li>تسريع الاستجابة</li>
+                        <li>تفعيل دور المواطن</li>
+                        <li>تكامل الجهات الحكومية</li>
+                    </ul>
+
+                    <h3>آلية العمل</h3>
+                    <div class="workflow">
+                        <div class="workflow-step">
+                            <i class="fas fa-sensor"></i>
+                            <span>جمع البيانات من حساسات IoT</span>
+                        </div>
+                        <div class="workflow-step">
+                            <i class="fas fa-microchip"></i>
+                            <span>تحليل فوري على أجهزة Edge</span>
+                        </div>
+                        <div class="workflow-step">
+                            <i class="fas fa-cloud"></i>
+                            <span>تحليل معمّق عبر السحابة</span>
+                        </div>
+                        <div class="workflow-step">
+                            <i class="fas fa-brain"></i>
+                            <span>اتخاذ قرارات ذكية</span>
+                        </div>
+                        <div class="workflow-step">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>عرض الحالة في لوحة تحكم لحظية</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-section">
+                    <h3>أدوار الفريق</h3>
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <i class="fas fa-user-tie"></i>
+                            <span>مدير مشروع</span>
+                        </div>
+                        <div class="team-member">
+                            <i class="fas fa-chart-line"></i>
+                            <span>مطور Dashboard</span>
+                        </div>
+                        <div class="team-member">
+                            <i class="fas fa-microchip"></i>
+                            <span>مهندس IoT</span>
+                        </div>
+                        <div class="team-member">
+                            <i class="fas fa-database"></i>
+                            <span>محلل بيانات</span>
+                        </div>
+                        <div class="team-member">
+                            <i class="fas fa-palette"></i>
+                            <span>مصمم تجربة المستخدم</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>تواصل معنا</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>sultanamawi@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>مكة المكرمة، المملكة العربية السعودية</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+966 50 000 0000</span>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <input type="text" placeholder="الاسم الكامل" required>
+                        <input type="email" placeholder="البريد الإلكتروني" required>
+                        <textarea placeholder="رسالتك" rows="5" required></textarea>
+                        <button type="submit" class="btn-primary">إرسال الرسالة</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-mosque"></i>
+                    <span>شبكة مكة الذكية</span>
+                </div>
+                <p>نحو مكة أذكى وأكثر استدامة – يهدف المشروع لتحويل مكة إلى مدينة ذكية، آمنة، ومستدامة تخدم المقيمين والحجاج بكفاءة</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 شبكة مكة الذكية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 

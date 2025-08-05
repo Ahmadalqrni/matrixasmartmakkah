@@ -1,0 +1,40 @@
+{
+  "name": "smart-mecca-network",
+  "version": "1.0.0",
+  "description": "Smart Mecca Network - Integrated Smart City Project for 2025",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve . -p 8000",
+    "dev": "npx live-server --port=8000 --open=/index.html",
+    "serve": "python server.py",
+    "build": "echo 'No build process needed for static site'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "smart-city",
+    "iot",
+    "ai",
+    "makkah",
+    "saudi-arabia",
+    "dashboard",
+    "arabic",
+    "rtl"
+  ],
+  "author": "Smart Mecca Network Team",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.0",
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/smart-mecca-network/website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/smart-mecca-network/website/issues"
+  },
+  "homepage": "https://smart-mecca-network.github.io",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+} 
